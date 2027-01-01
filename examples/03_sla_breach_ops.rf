@@ -1,0 +1,9 @@
+schema {
+  incident.id: string, incident.elapsed_minutes: number,
+  incident.sla_minutes: number, incident.resolved: bool
+}
+
+rule "sla_breach" severity high {
+  when not incident.resolved and incident.elapsed_minutes > incident.sla_minutes
+  alert "Incident {incident.id} exceeded its {incident.sla_minutes}-minute SLA"
+}

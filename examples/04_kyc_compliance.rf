@@ -1,0 +1,6 @@
+schema { customer.id: string, customer.review_status: string, customer.region: string }
+
+rule "kyc_review_missing" severity medium {
+  when customer.review_status contains "missing" and customer.region in ["EU", "UK"]
+  alert "KYC documents missing for {customer.id} ({customer.region})"
+}

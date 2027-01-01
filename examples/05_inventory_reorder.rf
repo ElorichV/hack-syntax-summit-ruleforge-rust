@@ -1,0 +1,9 @@
+schema {
+  item.sku: string, item.on_hand: number, item.reserved: number,
+  item.daily_demand: number, item.lead_days: number
+}
+
+rule "reorder" severity low {
+  when item.on_hand - item.reserved < item.daily_demand * item.lead_days
+  alert "Reorder {item.sku}: {item.on_hand} in stock, {item.reserved} reserved"
+}

@@ -1,0 +1,5 @@
+[
+  {"account":{"id":"AC-104","balance":-42.50,"type":"debit"}},
+  {"account":{"id":"AC-105","balance":110,"type":"debit"}},
+  {"account":{"id":"AC-106","balance":-12,"type":"credit"}}
+]

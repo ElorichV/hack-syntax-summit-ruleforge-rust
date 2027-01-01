@@ -1,0 +1,4 @@
+incident.id,incident.elapsed_minutes,incident.sla_minutes,incident.resolved
+INC-71,75,60,false
+INC-72,80,60,true
+INC-73,60,60,false

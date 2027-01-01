@@ -1,0 +1,3 @@
+item.sku,item.on_hand,item.reserved,item.daily_demand,item.lead_days
+SKU-RED,18,8,7,2
+SKU-BLUE,30,0,5,3

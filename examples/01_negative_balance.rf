@@ -1,0 +1,6 @@
+schema { account.balance: number, account.type: string, account.id: string }
+
+rule "saldo_negativo" severity high {
+  when account.balance < 0 and account.type == "debit"
+  alert "Saldo negativo en {account.id}"
+}

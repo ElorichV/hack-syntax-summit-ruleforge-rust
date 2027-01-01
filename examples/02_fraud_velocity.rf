@@ -1,0 +1,10 @@
+schema {
+  transaction.id: string, transaction.attempts_10m: number,
+  transaction.amount_cents: number, transaction.channel: string
+}
+
+rule "fraud_velocity" severity critical {
+  when transaction.attempts_10m >= 5
+    and (transaction.amount_cents > 50000 or transaction.channel in ["atm", "wire"])
+  alert "Review transaction {transaction.id}: {transaction.attempts_10m} attempts in 10 minutes"
+}

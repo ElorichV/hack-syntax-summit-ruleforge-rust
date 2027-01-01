@@ -1,0 +1,4 @@
+[
+  {"customer":{"id":"C-11","review_status":"missing_documents","region":"EU"}},
+  {"customer":{"id":"C-12","review_status":"verified","region":"UK"}}
+]
